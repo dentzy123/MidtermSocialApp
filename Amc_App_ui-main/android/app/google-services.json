@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "956295283579",
+    "project_id": "instavibe-54ed9",
+    "storage_bucket": "instavibe-54ed9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956295283579:android:722866920d0cc891e8f3de",
+        "android_client_info": {
+          "package_name": "com.example.socmed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-x-9CglNpn8P-Q6-Hgu_wf3i4RvVQGII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
